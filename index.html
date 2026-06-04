@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Gunjan ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    overflow:hidden;
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#ff9a9e,#fad0c4,#ffd1ff);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+}
+
+.container{
+    max-width:900px;
+    text-align:center;
+    padding:30px;
+    z-index:10;
+}
+
+h1{
+    font-family:'Dancing Script',cursive;
+    font-size:4rem;
+    margin-bottom:20px;
+}
+
+.subtitle{
+    font-size:1.2rem;
+    line-height:1.8;
+    margin-bottom:35px;
+}
+
+.note{
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(10px);
+    padding:18px;
+    margin:12px 0;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+
+.proposal{
+    margin-top:35px;
+}
+
+.proposal h2{
+    font-size:2.5rem;
+    margin-bottom:20px;
+}
+
+.buttons{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+button{
+    border:none;
+    cursor:pointer;
+    border-radius:50px;
+    padding:15px 35px;
+    font-size:1.1rem;
+    transition:.3s;
+}
+
+.yes{
+    background:white;
+    color:#ff4d88;
+    font-weight:bold;
+}
+
+.yes:hover{
+    transform:scale(1.1);
+}
+
+.no{
+    background:#ff4d88;
+    color:white;
+}
+
+#result{
+    margin-top:25px;
+    font-size:1.8rem;
+    font-weight:bold;
+}
+
+.heart{
+    position:fixed;
+    color:white;
+    animation:float linear infinite;
+    pointer-events:none;
+}
+
+@keyframes float{
+    from{
+        transform:translateY(100vh);
+        opacity:1;
+    }
+    to{
+        transform:translateY(-120px);
+        opacity:0;
+    }
+}
+
+.particle{
+    position:fixed;
+    width:8px;
+    height:8px;
+    border-radius:50%;
+    pointer-events:none;
+}
+
+.big-message{
+    position:fixed;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    font-size:3rem;
+    font-weight:bold;
+    text-align:center;
+    z-index:9999;
+    text-shadow:0 0 20px white;
+    animation:pop 1s ease;
+}
+
+@keyframes pop{
+    from{
+        opacity:0;
+        transform:translate(-50%,-50%) scale(.5);
+    }
+    to{
+        opacity:1;
+        transform:translate(-50%,-50%) scale(1);
+    }
+}
+
+.burst-heart{
+    position:fixed;
+    font-size:24px;
+    pointer-events:none;
+}
+
+@media(max-width:768px){
+
+    h1{
+        font-size:3rem;
+    }
+
+    .proposal h2{
+        font-size:1.8rem;
+    }
+
+    .big-message{
+        font-size:2rem;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Hidden YouTube Music -->
+<iframe
+id="music"
+width="0"
+height="0"
+src="https://www.youtube.com/embed/2zFdLDOADpw?enablejsapi=1"
+allow="autoplay"
+style="display:none;">
+</iframe>
+
+<div class="container">
+
+<h1>For Gunjan ❤️</h1>
+
+<p class="subtitle">
+The last few months have been incredibly special to me.
+Every conversation with you became the best part of my day.
+Every notification from you made me smile.
+Without even realizing it, you became someone very important to me.
+</p>
+
+<div class="note">💌 You make ordinary days feel beautiful.</div>
+
+<div class="note">💌 Every moment spent talking to you feels too short.</div>
+
+<div class="note">💌 Your smile has a way of making everything better.</div>
+
+<div class="note">💌 I love how comfortable and happy I feel around you.</div>
+
+<div class="note">💌 Out of everyone I could have met, I'm grateful it was you.</div>
+
+<div class="proposal">
+    <h2>Gunjan, will you be my girlfriend? ❤️</h2>
+
+    <div class="buttons">
+        <button class="yes" onclick="acceptLove()">YES 💖</button>
+        <button class="no" id="noBtn">NO 😝</button>
+    </div>
+
+    <div id="result"></div>
+</div>
+
+</div>
+
+<script>
+
+document.body.addEventListener("click",function(){
+
+document.getElementById("music").src=
+"https://www.youtube.com/embed/2zFdLDOADpw?autoplay=1&loop=1&playlist=2zFdLDOADpw";
+
+},{once:true});
+
+for(let i=0;i<40;i++){
+
+    const heart=document.createElement("div");
+
+    heart.className="heart";
+    heart.innerHTML="❤️";
+
+    heart.style.left=Math.random()*100+"vw";
+    heart.style.fontSize=(15+Math.random()*25)+"px";
+    heart.style.animationDuration=(5+Math.random()*6)+"s";
+
+    document.body.appendChild(heart);
+}
+
+const noBtn=document.getElementById("noBtn");
+
+noBtn.addEventListener("mouseover",()=>{
+
+    noBtn.style.position="relative";
+
+    noBtn.style.left=(Math.random()*250-125)+"px";
+    noBtn.style.top=(Math.random()*150-75)+"px";
+
+});
+
+function acceptLove(){
+
+    document.getElementById("result").innerHTML=
+    "❤️ You just made me the happiest person alive ❤️";
+
+    createFireworks();
+
+    for(let i=0;i<100;i++){
+        setTimeout(createHeartBurst,i*40);
+    }
+}
+
+function createFireworks(){
+
+    const message=document.createElement("div");
+
+    message.className="big-message";
+
+    message.innerHTML=
+    "💖 SHE SAID YES! 💖<br><br>I Like You So Much, Gunjan ❤️";
+
+    document.body.appendChild(message);
+
+    setTimeout(()=>{
+        message.remove();
+    },6000);
+
+    const colors=[
+        "#ff4d88",
+        "#ffd700",
+        "#00e5ff",
+        "#ffffff",
+        "#ff99cc",
+        "#ff6b6b"
+    ];
+
+    for(let f=0;f<15;f++){
+
+        setTimeout(()=>{
+
+            const x=Math.random()*window.innerWidth;
+            const y=Math.random()*window.innerHeight*0.6;
+
+            for(let i=0;i<40;i++){
+
+                const particle=document.createElement("div");
+
+                particle.className="particle";
+
+                particle.style.background=
+                colors[Math.floor(Math.random()*colors.length)];
+
+                particle.style.left=x+"px";
+                particle.style.top=y+"px";
+
+                document.body.appendChild(particle);
+
+                const angle=(Math.PI*2*i)/40;
+                const distance=Math.random()*180+80;
+
+                particle.animate([
+                    {
+                        transform:"translate(0,0)",
+                        opacity:1
+                    },
+                    {
+                        transform:`translate(
+                        ${Math.cos(angle)*distance}px,
+                        ${Math.sin(angle)*distance}px)`,
+                        opacity:0
+                    }
+                ],{
+                    duration:2000,
+                    easing:"ease-out"
+                });
+
+                setTimeout(()=>{
+                    particle.remove();
+                },2000);
+            }
+
+        },f*500);
+    }
+}
+
+function createHeartBurst(){
+
+    const heart=document.createElement("div");
+
+    heart.className="burst-heart";
+
+    heart.innerHTML="❤️";
+
+    heart.style.left=Math.random()*window.innerWidth+"px";
+    heart.style.top=window.innerHeight+"px";
+
+    document.body.appendChild(heart);
+
+    heart.animate([
+        {
+            transform:"translateY(0) scale(1)",
+            opacity:1
+        },
+        {
+            transform:`translateY(-${window.innerHeight}px) scale(2)`,
+            opacity:0
+        }
+    ],{
+        duration:4000,
+        easing:"ease-out"
+    });
+
+    setTimeout(()=>{
+        heart.remove();
+    },4000);
+}
+
+</script>
+
+</body>
+</html>
